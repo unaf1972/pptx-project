@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+*.pptx
+*.log
+venv/
+.venv/
+data/assets.db
+reports/
+docs/screenshot.png
+Automated_External_Exposure_Deck*.pptx
